@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://helpful-frangollo-c6ca93.netlify.app/sitemap.xml
